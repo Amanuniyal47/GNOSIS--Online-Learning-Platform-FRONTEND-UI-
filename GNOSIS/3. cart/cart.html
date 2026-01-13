@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>cart</title>
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<nav class="navbar">
+        <div class="nav-left">
+<a href="index.html">
+            <img width="200px" src="/Assets/logo/logo.png" alt="logo">
+       </a>        </div>
+
+
+        <div class="nav-center">
+            <div class="search-box">
+                <input type="text" placeholder="Search courses, topics">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+
+        <div class="nav-right">
+            <div class="nav-link"><a href="/8. plans/plans.html" class="nav-link">Plans & Pricing</a>
+</div>
+
+<div class="nav-item profile">
+       <a href="/4. profile/profile.html" class="profile-link">
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+        </a>
+    <div class="profile-dropdown">
+        <a href="/5. login & account/login.html">Login</a>
+        <a href="/2. course/courses.html">My Courses</a>
+        <a href="/6. about/about.html">ABOUT US </a>
+        <a href="/1. home/index.html">Home</a>
+    </div>
+</div>
+</nav>
+
+<main class="cart-wrapper">
+    <h2>My Cart</h2>
+
+    <div class="cart-card">
+        <img src="/Assets/cart/python.jpg" alt="Course 1">
+        <div class="cart-content">
+            <h3>Introduction to Python</h3>
+            <p>Learn Python programming from scratch, perfect for beginners.</p>
+            <div class="cart-bottom">
+                <div class="price-rating">
+                    <span class="price">₹799</span>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                </div>
+                <button class="remove-btn">Remove</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-card">
+        <img src="/Assets/cart/python.jpg" alt="Course 2">
+        <div class="cart-content">
+            <h3>Machine Learning Basics</h3>
+            <p>Get started with ML algorithms and practical applications.</p>
+            <div class="cart-bottom">
+                <div class="price-rating">
+                    <span class="price">₹1999</span>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                </div>
+                <button class="remove-btn">Remove</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="checkout-section">
+        <span>Total: ₹2798</span>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+</main>
+
+</body>
+</html>
